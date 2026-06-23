@@ -1,0 +1,33 @@
+name: cinetra
+description: "Cinetra — Aplikasi penemuan TV Show yang data-driven, dibangun dengan Flutter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # --- Networking ---
+  http: ^1.2.0                  # Memanggil REST API (TVMaze)
+
+  # --- State Management ---
+  provider: ^6.1.2              # ChangeNotifier + Consumer
+
+  # --- Offline / Caching ---
+  shared_preferences: ^2.2.3    # Menyimpan data terakhir secara lokal
+
+  # --- UI / UX ---
+  shimmer: ^3.0.0               # Efek shimmer saat loading
+  cached_network_image: ^3.3.1  # Cache gambar poster otomatis
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
